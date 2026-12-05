@@ -1,137 +1,42 @@
-[09:53:58] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[09:53:59] [Worker-Main-23/INFO]: Loaded 1866 advancements
-[09:53:59] [Server thread/INFO]: Starting minecraft server version 26.3
-[09:53:59] [Server thread/INFO]: Loading properties
-[09:53:59] [Server thread/INFO]: Default game type: SURVIVAL
-[09:53:59] [Server thread/INFO]: Generating keypair
-[09:53:59] [Server thread/INFO]: Starting Minecraft server on *:25566
-[09:53:59] [Server thread/INFO]: Preparing level "world"
-[09:53:59] [Server thread/INFO]: Loading 0 persistent chunks...
-[09:53:59] [Server thread/INFO]: Preparing spawn area: 100%
-[09:53:59] [Server thread/INFO]: Time elapsed: 11 ms
-[09:53:59] [Server thread/INFO]: Done (0.253s)! For help, type "help"
-[09:53:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[09:53:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[09:53:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[09:55:01] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[10:48:34] [User Authenticator #1/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[10:48:35] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:47768] logged in with entity id 130 at (134.7489646565271, 69.9375, -39.53678331541007)
-[10:48:35] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[10:54:25] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[10:56:21] [User Authenticator #2/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
-[10:56:22] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:51284] logged in with entity id 6696 at (141.4934043048477, 70.0, -37.204643399335616)
-[10:56:22] [Server thread/INFO]: System chat: Coralius joined the game
-[10:59:16] [Server thread/INFO]: System chat: [Squidward_64: Teleported Squidward_64 to -5768.500000, 65.000000, -4854.500000]
-[11:00:38] [Server thread/INFO]: System chat: Coralius has made the advancement [We Need to Go Deeper]
-[11:00:43] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:night]
-[11:01:23] [Server thread/INFO]: System chat: Coralius tried to swim in lava
-[11:04:46] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[11:05:30] [Server thread/INFO]: System chat: [Squidward_64: Teleported Squidward_64 to 2215.500000, 70.000000, 2280.500000]
-[11:05:47] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:night]
-[11:08:44] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[11:09:25] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Slime]
-[11:10:13] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Slime]
-[11:10:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-45, y=74, z=-62} BlockPos{x=-46, y=73, z=-62}
-[11:10:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-45, y=74, z=-62} BlockPos{x=-46, y=73, z=-62}
-[11:10:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-45, y=74, z=-62} BlockPos{x=-46, y=73, z=-62}
-[11:10:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-45, y=74, z=-62} BlockPos{x=-46, y=73, z=-62}
-[11:10:31] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=-45, y=74, z=-62} BlockPos{x=-46, y=73, z=-62}
-[11:10:54] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[11:10:54] [Server thread/INFO]: System chat: Squidward_64 left the game
-[11:12:07] [User Authenticator #3/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[11:12:08] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:60572] logged in with entity id 21431 at (2047.646442196754, 63.0, 2482.3933966963996)
-[11:12:08] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[11:12:29] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Slime]
-[11:12:58] [Server thread/INFO]: System chat: Coralius burned to death
-[11:13:10] [Server thread/INFO]: System chat: [Squidward_64: Teleported Squidward_64 to Coralius]
-[11:18:17] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[11:20:25] [Server thread/INFO]: System chat: [Squidward_64: Set the weather to clear]
-[11:27:47] [Server thread/INFO]: System chat: [Squidward_64: Set the weather to clear]
-[11:27:53] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[11:32:46] [Server thread/INFO]: System chat: Coralius was doomed to fall by Skeleton
-[11:37:19] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[11:46:39] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[11:49:29] [Server thread/INFO]: System chat: Coralius tried to swim in lava
-[11:49:53] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[11:59:07] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[11:59:59] [Server thread/INFO]: System chat: Coralius fell from a high place
-[12:03:26] [Server thread/INFO]: System chat: Coralius tried to swim in lava
-[12:08:14] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:08:19] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:08:20] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:08:21] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:08:22] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:10:57] [Server thread/INFO]: System chat: Coralius has made the advancement [Sneak 100]
-[12:14:49] [Server thread/INFO]: Coralius lost connection: Disconnected
-[12:14:49] [Server thread/INFO]: System chat: Coralius left the game
-[12:15:57] [Server thread/INFO]: System chat: [Squidward_64: Gave 3 [Amethyst Shard] to Squidward_64]
-[12:18:15] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:20:37] [User Authenticator #4/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
-[12:20:38] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:38574] logged in with entity id 48866 at (141.7009732023767, 72.0, -37.650224220714655)
-[12:20:38] [Server thread/INFO]: System chat: Coralius joined the game
-[12:24:44] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Chicken]
-[12:24:54] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Chicken]
-[12:27:31] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:37:08] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:40:05] [Server thread/INFO]: System chat: [Squidward_64: Set the weather to clear]
-[12:46:19] [Server thread/INFO]: System chat: [Squidward_64: Teleported Coralius to Squidward_64]
-[12:46:56] [Server thread/INFO]: System chat: [Squidward_64: Teleported Squidward_64 to Coralius]
-[12:47:14] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:50:33] [Server thread/INFO]: System chat: [Squidward_64: Teleported Coralius to Squidward_64]
-[12:50:43] [Server thread/INFO]: Coralius lost connection: Disconnected
-[12:50:43] [Server thread/INFO]: System chat: Coralius left the game
-[12:50:45] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[12:50:45] [Server thread/INFO]: System chat: Squidward_64 left the game
-[12:51:46] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[14:42:00] [User Authenticator #5/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[14:42:00] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:35432] logged in with entity id 62289 at (133.5971168885856, 85.0, -58.73991770853476)
-[14:42:00] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[14:42:58] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Experience Orb]
-[14:43:39] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Experience Orb]
-[14:45:26] [Server thread/INFO]: System chat: [Squidward_64: Set the weather to clear]
-[14:46:47] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[14:49:58] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[14:58:55] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[15:08:49] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[15:18:45] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[15:27:48] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[15:28:41] [Server thread/INFO]: System chat: [Squidward_64: Applied enchantment Unbreaking III to Squidward_64's item]
-[15:28:57] [Server thread/INFO]: System chat: Squidward_64 has made the advancement [Sneak 100]
-[15:32:32] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[15:32:32] [Server thread/INFO]: System chat: Squidward_64 left the game
-[15:33:32] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[15:48:23] [User Authenticator #6/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[15:48:23] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:43284] logged in with entity id 77420 at (88.89590122953098, 70.0, 6.044012597786838)
-[15:48:23] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[15:48:25] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[15:48:25] [Server thread/INFO]: System chat: Squidward_64 left the game
-[15:49:25] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[18:07:14] [User Authenticator #7/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
-[18:07:15] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:40260] logged in with entity id 77890 at (134.9624114404982, 86.5, -57.21203970805289)
-[18:07:15] [Server thread/INFO]: System chat: Coralius joined the game
-[19:17:53] [Server thread/INFO]: Coralius lost connection: Disconnected
-[19:17:53] [Server thread/INFO]: System chat: Coralius left the game
-[19:18:51] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[19:30:22] [User Authenticator #8/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
-[19:30:23] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:59532] logged in with entity id 99448 at (124.9115161727326, 70.0, -36.2924542217829)
-[19:30:23] [Server thread/INFO]: System chat: Coralius joined the game
-[20:04:01] [Server thread/INFO]: Coralius lost connection: Disconnected
-[20:04:01] [Server thread/INFO]: System chat: Coralius left the game
-[20:04:59] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[23:00:57] [User Authenticator #9/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[23:00:58] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:38808] logged in with entity id 109497 at (88.89590122953098, 70.0, 6.044012597786838)
-[23:00:58] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[23:02:27] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[23:02:27] [Server thread/INFO]: System chat: Squidward_64 left the game
-[23:03:09] [User Authenticator #10/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[23:03:09] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:35416] logged in with entity id 111269 at (139.1234315837064, 70.0, -33.30000001192093)
-[23:03:09] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[23:04:31] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[23:04:31] [Server thread/INFO]: System chat: Squidward_64 left the game
-[23:04:36] [Server thread/INFO]: System chat: Stopping the server
-[23:04:36] [Server thread/INFO]: Stopping server
-[23:04:36] [Server thread/INFO]: Saving players
-[23:04:36] [Server thread/INFO]: Saving worlds
-[23:04:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[23:04:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[23:04:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[23:10:28] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[23:10:29] [Worker-Main-14/INFO]: Loaded 1866 advancements
+[23:10:29] [Server thread/INFO]: Starting minecraft server version 26.3
+[23:10:29] [Server thread/INFO]: Loading properties
+[23:10:29] [Server thread/INFO]: Default game type: SURVIVAL
+[23:10:29] [Server thread/INFO]: Generating keypair
+[23:10:29] [Server thread/INFO]: Starting Minecraft server on *:25566
+[23:10:29] [Server thread/INFO]: Preparing level "world"
+[23:10:29] [Server thread/INFO]: Loading 0 persistent chunks...
+[23:10:29] [Server thread/INFO]: Time elapsed: 14 ms
+[23:10:29] [Server thread/INFO]: Done (0.246s)! For help, type "help"
+[23:10:29] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[23:10:29] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[23:10:29] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[23:10:37] [User Authenticator #1/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
+[23:10:38] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:43662] logged in with entity id 113 at (93.09257491102329, 85.0, 41.06881115691657)
+[23:10:38] [Server thread/INFO]: System chat: Squidward_64 joined the game
+[23:10:59] [User Authenticator #2/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
+[23:11:00] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:35148] logged in with entity id 1124 at (107.44827023465007, 79.5, -53.662200632300674)
+[23:11:00] [Server thread/INFO]: System chat: Coralius joined the game
+[23:11:45] [Server thread/INFO]: Coralius lost connection: Timed out
+[23:11:45] [Server thread/INFO]: System chat: Coralius left the game
+[23:11:56] [User Authenticator #3/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
+[23:11:57] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:42274] logged in with entity id 1597 at (134.33773747808266, 70.0, -33.20891125609379)
+[23:11:57] [Server thread/INFO]: System chat: Coralius joined the game
+[23:14:21] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
+[23:16:47] [Server thread/INFO]: Coralius lost connection: Disconnected
+[23:16:47] [Server thread/INFO]: System chat: Coralius left the game
+[23:18:00] [User Authenticator #4/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
+[23:18:01] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:53808] logged in with entity id 4427 at (113.871315978179, 63.0, 1.5977135214694014)
+[23:18:01] [Server thread/INFO]: System chat: Coralius joined the game
+[23:18:38] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
+[23:18:38] [Server thread/INFO]: System chat: Squidward_64 left the game
+[23:18:41] [Server thread/INFO]: Coralius lost connection: Disconnected
+[23:18:41] [Server thread/INFO]: System chat: Coralius left the game
+[23:19:03] [Server thread/INFO]: System chat: Stopping the server
+[23:19:03] [Server thread/INFO]: Stopping server
+[23:19:03] [Server thread/INFO]: Saving players
+[23:19:03] [Server thread/INFO]: Saving worlds
+[23:19:03] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[23:19:03] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[23:19:03] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
