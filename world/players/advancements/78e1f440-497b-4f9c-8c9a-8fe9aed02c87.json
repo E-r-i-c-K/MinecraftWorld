@@ -2760,12 +2760,6 @@
     },
     "done": true
   },
-  "minecraft:adventure/avoid_vibration": {
-    "criteria": {
-      "avoid_vibration": "2026-12-05 15:28:57 +0100"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/pink_wool_slab": {
     "criteria": {
       "has_pink_wool": "2026-12-05 15:13:50 +0100"
@@ -2775,18 +2769,6 @@
   "minecraft:recipes/building_blocks/pink_wool_stairs": {
     "criteria": {
       "has_pink_wool": "2026-12-05 15:13:50 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/red_wool_slab": {
-    "criteria": {
-      "has_red_wool": "2026-12-05 15:16:16 +0100"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/red_wool_stairs": {
-    "criteria": {
-      "has_red_wool": "2026-12-05 15:16:16 +0100"
     },
     "done": true
   },
@@ -2808,6 +2790,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/red_wool_slab": {
+    "criteria": {
+      "has_red_wool": "2026-12-05 15:16:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/red_wool_stairs": {
+    "criteria": {
+      "has_red_wool": "2026-12-05 15:16:16 +0100"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/red_banner": {
     "criteria": {
       "has_red_wool": "2026-12-05 15:16:16 +0100"
@@ -2823,6 +2817,12 @@
   "minecraft:recipes/decorations/red_carpet": {
     "criteria": {
       "has_red_wool": "2026-12-05 15:16:16 +0100"
+    },
+    "done": true
+  },
+  "minecraft:adventure/avoid_vibration": {
+    "criteria": {
+      "avoid_vibration": "2026-12-05 15:28:57 +0100"
     },
     "done": true
   },

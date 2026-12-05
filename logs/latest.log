@@ -100,3 +100,38 @@
 [15:32:32] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
 [15:32:32] [Server thread/INFO]: System chat: Squidward_64 left the game
 [15:33:32] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[15:48:23] [User Authenticator #6/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
+[15:48:23] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:43284] logged in with entity id 77420 at (88.89590122953098, 70.0, 6.044012597786838)
+[15:48:23] [Server thread/INFO]: System chat: Squidward_64 joined the game
+[15:48:25] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
+[15:48:25] [Server thread/INFO]: System chat: Squidward_64 left the game
+[15:49:25] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[18:07:14] [User Authenticator #7/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
+[18:07:15] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:40260] logged in with entity id 77890 at (134.9624114404982, 86.5, -57.21203970805289)
+[18:07:15] [Server thread/INFO]: System chat: Coralius joined the game
+[19:17:53] [Server thread/INFO]: Coralius lost connection: Disconnected
+[19:17:53] [Server thread/INFO]: System chat: Coralius left the game
+[19:18:51] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[19:30:22] [User Authenticator #8/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
+[19:30:23] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:59532] logged in with entity id 99448 at (124.9115161727326, 70.0, -36.2924542217829)
+[19:30:23] [Server thread/INFO]: System chat: Coralius joined the game
+[20:04:01] [Server thread/INFO]: Coralius lost connection: Disconnected
+[20:04:01] [Server thread/INFO]: System chat: Coralius left the game
+[20:04:59] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[23:00:57] [User Authenticator #9/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
+[23:00:58] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:38808] logged in with entity id 109497 at (88.89590122953098, 70.0, 6.044012597786838)
+[23:00:58] [Server thread/INFO]: System chat: Squidward_64 joined the game
+[23:02:27] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
+[23:02:27] [Server thread/INFO]: System chat: Squidward_64 left the game
+[23:03:09] [User Authenticator #10/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
+[23:03:09] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:35416] logged in with entity id 111269 at (139.1234315837064, 70.0, -33.30000001192093)
+[23:03:09] [Server thread/INFO]: System chat: Squidward_64 joined the game
+[23:04:31] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
+[23:04:31] [Server thread/INFO]: System chat: Squidward_64 left the game
+[23:04:36] [Server thread/INFO]: System chat: Stopping the server
+[23:04:36] [Server thread/INFO]: Stopping server
+[23:04:36] [Server thread/INFO]: Saving players
+[23:04:36] [Server thread/INFO]: Saving worlds
+[23:04:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[23:04:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[23:04:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
