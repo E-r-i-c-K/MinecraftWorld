@@ -556,6 +556,7 @@
       "minecraft:husk": "2026-11-29 11:42:17 +0100",
       "minecraft:bogged": "2026-11-29 11:40:58 +0100",
       "minecraft:ghast": "2026-11-28 12:25:19 +0100",
+      "minecraft:piglin": "2026-12-06 09:42:33 +0100",
       "minecraft:breeze": "2026-11-29 11:43:28 +0100",
       "minecraft:enderman": "2026-11-27 13:59:18 +0100",
       "minecraft:spider": "2026-11-21 18:45:15 +0100",
@@ -2823,6 +2824,24 @@
   "minecraft:adventure/avoid_vibration": {
     "criteria": {
       "avoid_vibration": "2026-12-05 15:28:57 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/activator_rail": {
+    "criteria": {
+      "has_rail": "2026-12-06 09:58:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/detector_rail": {
+    "criteria": {
+      "has_rail": "2026-12-06 09:58:55 +0100"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/powered_rail": {
+    "criteria": {
+      "has_rail": "2026-12-06 09:58:55 +0100"
     },
     "done": true
   },
