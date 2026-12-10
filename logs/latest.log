@@ -1,102 +1,26 @@
-[16:48:05] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[16:48:06] [Worker-Main-20/INFO]: Loaded 1866 advancements
-[16:48:06] [Server thread/INFO]: Starting minecraft server version 26.3
-[16:48:06] [Server thread/INFO]: Loading properties
-[16:48:06] [Server thread/INFO]: Default game type: SURVIVAL
-[16:48:06] [Server thread/INFO]: Generating keypair
-[16:48:06] [Server thread/INFO]: Starting Minecraft server on *:25566
-[16:48:06] [Server thread/INFO]: Preparing level "world"
-[16:48:07] [Server thread/INFO]: Loading 0 persistent chunks...
-[16:48:07] [Server thread/INFO]: Preparing spawn area: 100%
-[16:48:07] [Server thread/INFO]: Time elapsed: 11 ms
-[16:48:07] [Server thread/INFO]: Done (0.311s)! For help, type "help"
-[16:48:07] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[16:48:07] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[16:48:07] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[16:48:49] [User Authenticator #1/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[16:48:50] [Server thread/INFO]: Squidward_64[/192.168.224.1:55072] logged in with entity id 124 at (92.97628079196227, 76.0, -49.34439756495589)
-[16:48:50] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[16:51:39] [Server thread/INFO]: System chat: [Squidward_64: Gave 1 [Iron Shovel] to Squidward_64]
-[16:55:04] [Server thread/INFO]: System chat: [Squidward_64: Gave 3 [White Bed] to Squidward_64]
-[16:55:10] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[16:55:55] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Villager]
-[16:56:00] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Villager]
-[16:56:01] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Villager]
-[16:56:47] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:midnight]
-[16:56:56] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[16:57:24] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:night]
-[16:58:06] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[17:00:37] [Server thread/INFO]: Villager Villager['Villager'/2513, l='ServerLevel[New World]', x=84.70, y=73.59, z=-55.30] died, message: 'Villager was slain by Squidward_64'
-[17:00:41] [Server thread/INFO]: Villager Villager['Villager'/2535, l='ServerLevel[New World]', x=84.70, y=73.28, z=-55.30] died, message: 'Villager was slain by Squidward_64'
-[17:00:42] [Server thread/INFO]: Villager Villager['Villager'/2540, l='ServerLevel[New World]', x=84.70, y=73.00, z=-55.56] died, message: 'Villager was slain by Squidward_64'
-[17:01:06] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Villager]
-[17:01:08] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Villager]
-[17:01:09] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Villager]
-[17:01:51] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[17:06:43] [Server thread/INFO]: System chat: [Squidward_64: Gave 1 [Iron Shovel] to Squidward_64]
-[17:08:50] [Server thread/INFO]: System chat: [Squidward_64: Gave 1 [Iron Shovel] to Squidward_64]
-[17:10:18] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[17:13:34] [Server thread/INFO]: System chat: [Squidward_64: Gave 1 [Daylight Detector] to Squidward_64]
-[17:13:44] [Server thread/INFO]: System chat: [Squidward_64: Gave 64 [Redstone Dust] to Squidward_64]
-[17:13:58] [Server thread/INFO]: System chat: [Squidward_64: Gave 1 [Sticky Piston] to Squidward_64]
-[17:15:16] [Server thread/INFO]: System chat: [Squidward_64: Gave 1 [Redstone Torch] to Squidward_64]
-[17:16:14] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:night]
-[17:16:55] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[17:17:24] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:night]
-[17:17:32] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[17:17:34] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[17:17:34] [Server thread/INFO]: System chat: Squidward_64 left the game
-[17:18:30] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[17:18:37] [User Authenticator #2/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[17:18:37] [Server thread/INFO]: Squidward_64[/192.168.224.1:60340] logged in with entity id 8593 at (88.72478941326156, 72.9375, -55.27300248109165)
-[17:18:37] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[17:19:03] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:night]
-[17:19:17] [Server thread/INFO]: Villager Villager['Villager'/8483, l='ServerLevel[New World]', x=85.51, y=74.00, z=-55.30] died, message: 'Villager was slain by Squidward_64'
-[17:19:19] [Server thread/INFO]: Villager Villager['Villager'/8482, l='ServerLevel[New World]', x=85.51, y=74.00, z=-55.51] died, message: 'Villager was slain by Squidward_64'
-[17:19:20] [Server thread/INFO]: Villager Villager['Villager'/8484, l='ServerLevel[New World]', x=84.70, y=73.00, z=-55.32] died, message: 'Villager was slain by Squidward_64'
-[17:20:07] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Villager]
-[17:20:10] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Villager]
-[17:20:13] [Server thread/INFO]: System chat: [Squidward_64: Summoned new Villager]
-[17:20:23] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[17:20:40] [Server thread/INFO]: System chat: [Squidward_64: Set the weather to clear]
-[17:26:08] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:night]
-[17:26:16] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[17:32:29] [Server thread/INFO]: System chat: [Squidward_64: Set own game mode to Spectator Mode]
-[17:33:24] [Server thread/INFO]: System chat: [Squidward_64: Set own game mode to Survival Mode]
-[17:40:00] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[17:44:12] [Server thread/INFO]: System chat: Set the weather to clear
-[17:44:17] [Server thread/INFO]: System chat: Set minecraft:overworld to time marker minecraft:night
-[17:44:24] [Server thread/INFO]: System chat: Set minecraft:overworld to time marker minecraft:day
-[17:55:59] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[18:02:56] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[18:03:01] [Server thread/INFO]: System chat: [Squidward_64: Set the weather to clear]
-[18:03:17] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:night]
-[18:03:24] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[18:19:08] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[18:28:56] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[18:28:59] [Server thread/INFO]: System chat: [Squidward_64: Set the weather to clear]
-[18:29:10] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:night]
-[18:29:17] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[18:39:46] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[19:09:58] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[19:20:42] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[19:31:44] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[19:33:26] [Server thread/INFO]: System chat: [Squidward_64: Set the weather to clear]
-[19:33:30] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:night]
-[19:33:34] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[19:45:19] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[20:08:51] [Server thread/INFO]: System chat: [Squidward_64: Set the weather to clear]
-[20:11:22] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=92, y=71, z=-33} BlockPos{x=92, y=71, z=-34}
-[20:11:24] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=92, y=69, z=-30} BlockPos{x=92, y=70, z=-27}
-[20:11:52] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=95, y=62, z=-6} BlockPos{x=95, y=63, z=-5}
-[20:11:52] [Server thread/WARN]: Mismatch in destroy block pos: BlockPos{x=95, y=62, z=-6} BlockPos{x=95, y=63, z=-5}
-[20:13:09] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[20:18:14] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[20:18:14] [Server thread/INFO]: System chat: Squidward_64 left the game
-[20:18:18] [Server thread/INFO]: System chat: Stopping the server
-[20:18:18] [Server thread/INFO]: Stopping server
-[20:18:18] [Server thread/INFO]: Saving players
-[20:18:18] [Server thread/INFO]: Saving worlds
-[20:18:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[20:18:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[20:18:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[13:56:11] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[13:56:12] [Worker-Main-22/INFO]: Loaded 1919 advancements
+[13:56:12] [Server thread/INFO]: Starting minecraft server version 26.4
+[13:56:12] [Server thread/INFO]: Loading properties
+[13:56:12] [Server thread/INFO]: Default game type: SURVIVAL
+[13:56:12] [Server thread/INFO]: Starting Minecraft server on *:25566
+[13:56:13] [Server thread/INFO]: Preparing level "world"
+[13:56:13] [Server thread/INFO]: Loading 0 persistent chunks...
+[13:56:13] [Server thread/INFO]: Preparing spawn area: 100%
+[13:56:13] [Server thread/INFO]: Time elapsed: 11 ms
+[13:56:13] [Server thread/INFO]: Done (0.287s)! For help, type "help"
+[13:56:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[13:56:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[13:56:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[13:56:30] [User Authenticator #1/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
+[13:56:31] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:52894] logged in with entity id 178 at (80.85226068977344, 72.9375, -47.50870189391413)
+[13:56:31] [Server thread/INFO]: System chat: Squidward_64 joined the game
+[13:56:45] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
+[13:56:45] [Server thread/INFO]: System chat: Squidward_64 left the game
+[13:56:50] [Server thread/INFO]: System chat: Stopping the server
+[13:56:50] [Server thread/INFO]: Stopping server
+[13:56:50] [Server thread/INFO]: Saving players
+[13:56:50] [Server thread/INFO]: Saving worlds
+[13:56:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[13:56:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[13:56:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
