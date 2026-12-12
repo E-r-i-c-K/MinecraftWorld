@@ -2865,5 +2865,11 @@
     },
     "done": true
   },
+  "minecraft:adventure/sleep_in_bed": {
+    "criteria": {
+      "slept_in_bed": "2026-12-12 11:37:29 +0100"
+    },
+    "done": true
+  },
   "DataVersion": 5136
 }
