@@ -1,7 +1,7 @@
-[10:19:39] [Server thread/INFO]: System chat: Stopping the server
-[10:19:39] [Server thread/INFO]: Stopping server
-[10:19:39] [Server thread/INFO]: Saving players
-[10:19:39] [Server thread/INFO]: Saving worlds
-[10:19:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[10:19:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[10:19:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[00:54:33] [Server thread/INFO]: System chat: Stopping the server
+[00:54:33] [Server thread/INFO]: Stopping server
+[00:54:33] [Server thread/INFO]: Saving players
+[00:54:33] [Server thread/INFO]: Saving worlds
+[00:54:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[00:54:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[00:54:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
