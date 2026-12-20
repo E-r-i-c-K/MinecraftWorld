@@ -1,32 +1,21 @@
-[12:32:23] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[12:32:24] [Worker-Main-29/INFO]: Loaded 1919 advancements
-[12:32:24] [Server thread/INFO]: Starting minecraft server version 26.4.1
-[12:32:24] [Server thread/INFO]: Loading properties
-[12:32:24] [Server thread/INFO]: Default game type: SURVIVAL
-[12:32:24] [Server thread/INFO]: Starting Minecraft server on *:25566
-[12:32:24] [Server thread/INFO]: Preparing level "world"
-[12:32:24] [Server thread/INFO]: Loading 0 persistent chunks...
-[12:32:24] [Server thread/INFO]: Preparing spawn area: 100%
-[12:32:24] [Server thread/INFO]: Time elapsed: 11 ms
-[12:32:24] [Server thread/INFO]: Done (0.253s)! For help, type "help"
-[12:32:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[12:32:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[12:32:24] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[12:33:07] [User Authenticator #1/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[12:33:08] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:40042] logged in with entity id 186 at (90.16028372065088, 77.0, -41.432595924128925)
-[12:33:08] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[12:38:06] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:39:58] [Server thread/INFO]: System chat: [Squidward_64: Gave 800 [Moss Block] to Squidward_64]
-[12:41:36] [Server thread/INFO]: System chat: [Squidward_64: Gave 128 [Polished Andesite] to Squidward_64]
-[12:45:19] [Server thread/INFO]: System chat: [Squidward_64: Gave 400 [Dark Oak Log] to Squidward_64]
-[12:47:43] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[12:49:51] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[12:49:51] [Server thread/INFO]: System chat: Squidward_64 left the game
-[12:50:50] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[16:57:41] [Server thread/INFO]: System chat: Stopping the server
-[16:57:41] [Server thread/INFO]: Stopping server
-[16:57:41] [Server thread/INFO]: Saving players
-[16:57:41] [Server thread/INFO]: Saving worlds
-[16:57:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[16:57:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[16:57:41] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[16:58:57] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[16:58:58] [Worker-Main-6/INFO]: Loaded 1919 advancements
+[16:58:58] [Server thread/INFO]: Starting minecraft server version 26.4.1
+[16:58:58] [Server thread/INFO]: Loading properties
+[16:58:58] [Server thread/INFO]: Default game type: SURVIVAL
+[16:58:58] [Server thread/INFO]: Starting Minecraft server on *:25566
+[16:58:58] [Server thread/INFO]: Preparing level "world"
+[16:58:59] [Server thread/INFO]: Loading 0 persistent chunks...
+[16:58:59] [Server thread/INFO]: Time elapsed: 14 ms
+[16:58:59] [Server thread/INFO]: Done (0.362s)! For help, type "help"
+[16:58:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[16:58:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[16:58:59] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[16:59:57] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[23:27:33] [Server thread/INFO]: System chat: Stopping the server
+[23:27:33] [Server thread/INFO]: Stopping server
+[23:27:33] [Server thread/INFO]: Saving players
+[23:27:33] [Server thread/INFO]: Saving worlds
+[23:27:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[23:27:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[23:27:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
