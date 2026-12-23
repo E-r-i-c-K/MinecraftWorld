@@ -483,6 +483,7 @@
   },
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
+      "cooked_porkchop": "2026-12-23 23:11:01 +0100",
       "apple": "2026-11-21 17:29:57 +0100",
       "glow_berries": "2026-11-21 17:52:11 +0100",
       "cooked_beef": "2026-12-04 13:45:07 +0100",
