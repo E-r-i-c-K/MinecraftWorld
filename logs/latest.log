@@ -1,31 +1,28 @@
-[12:06:16] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[12:06:17] [Worker-Main-4/INFO]: Loaded 1919 advancements
-[12:06:17] [Server thread/INFO]: Starting minecraft server version 26.4.1
-[12:06:17] [Server thread/INFO]: Loading properties
-[12:06:17] [Server thread/INFO]: Default game type: SURVIVAL
-[12:06:17] [Server thread/INFO]: Starting Minecraft server on *:25566
-[12:06:18] [Server thread/INFO]: Preparing level "world"
-[12:06:18] [Server thread/INFO]: Loading 0 persistent chunks...
-[12:06:18] [Server thread/INFO]: Preparing spawn area: 100%
-[12:06:18] [Server thread/INFO]: Time elapsed: 16 ms
-[12:06:18] [Server thread/INFO]: Done (0.320s)! For help, type "help"
-[12:06:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[12:06:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[12:06:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[12:07:18] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[14:16:12] [User Authenticator #1/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[14:16:15] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:47046] logged in with entity id 66 at (17.60117194797261, 62.11076431274413, 400.49044597659935)
-[14:16:15] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[14:34:11] [Server thread/WARN]: Lennox12345Apfel moved too quickly! -7.937017585439847,0.9375,6.152083482198577
-[14:37:38] [Server thread/INFO]: <Lennox12345Apfel> T
-[15:18:07] [Server thread/INFO]: <Lennox12345Apfel> wwwwww
-[16:02:53] [Server thread/INFO]: Lennox12345Apfel lost connection: Disconnected
-[16:02:53] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[16:03:52] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[16:24:55] [Server thread/INFO]: System chat: Stopping the server
-[16:24:55] [Server thread/INFO]: Stopping server
-[16:24:55] [Server thread/INFO]: Saving players
-[16:24:55] [Server thread/INFO]: Saving worlds
-[16:24:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[16:24:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[16:24:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[16:25:42] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[16:25:43] [Worker-Main-28/INFO]: Loaded 1919 advancements
+[16:25:43] [Server thread/INFO]: Starting minecraft server version 26.4.1
+[16:25:43] [Server thread/INFO]: Loading properties
+[16:25:43] [Server thread/INFO]: Default game type: SURVIVAL
+[16:25:43] [Server thread/INFO]: Starting Minecraft server on *:25566
+[16:25:43] [Server thread/INFO]: Preparing level "world"
+[16:25:43] [Server thread/INFO]: Loading 0 persistent chunks...
+[16:25:43] [Server thread/INFO]: Preparing spawn area: 100%
+[16:25:43] [Server thread/INFO]: Time elapsed: 16 ms
+[16:25:43] [Server thread/INFO]: Done (0.257s)! For help, type "help"
+[16:25:43] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[16:25:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[16:25:44] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[16:25:47] [User Authenticator #1/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
+[16:25:48] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:56056] logged in with entity id 145 at (76.0760266498555, 96.0, 5.49044017682756)
+[16:25:48] [Server thread/INFO]: System chat: Squidward_64 joined the game
+[16:25:59] [Server thread/INFO]: System chat: [Squidward_64: Whitelist is now turned off]
+[16:27:06] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
+[16:27:06] [Server thread/INFO]: System chat: Squidward_64 left the game
+[16:28:05] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[22:55:21] [Server thread/INFO]: System chat: Stopping the server
+[22:55:21] [Server thread/INFO]: Stopping server
+[22:55:21] [Server thread/INFO]: Saving players
+[22:55:21] [Server thread/INFO]: Saving worlds
+[22:55:21] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[22:55:21] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[22:55:21] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
