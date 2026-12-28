@@ -1,62 +1,31 @@
-[10:45:08] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[10:45:08] [Worker-Main-6/INFO]: Loaded 1919 advancements
-[10:45:09] [Server thread/INFO]: Starting minecraft server version 26.4.1
-[10:45:09] [Server thread/INFO]: Loading properties
-[10:45:09] [Server thread/INFO]: Default game type: SURVIVAL
-[10:45:09] [Server thread/INFO]: Starting Minecraft server on *:25566
-[10:45:09] [Server thread/INFO]: Preparing level "world"
-[10:45:09] [Server thread/INFO]: Loading 0 persistent chunks...
-[10:45:09] [Server thread/INFO]: Time elapsed: 10 ms
-[10:45:09] [Server thread/INFO]: Done (0.317s)! For help, type "help"
-[10:45:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[10:45:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[10:45:09] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[10:46:08] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[11:52:40] [Server thread/WARN]: handleDisconnection() called twice
-[11:54:13] [User Authenticator #1/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[11:54:14] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:33520] logged in with entity id 133 at (74.04632299143397, 79.0, -90.82191513771242)
-[11:54:15] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[11:54:18] [Server thread/INFO]: System chat: [Squidward_64: Set minecraft:overworld to time marker minecraft:day]
-[11:54:23] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[11:54:23] [Server thread/INFO]: System chat: Squidward_64 left the game
-[11:55:21] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[12:01:06] [User Authenticator #2/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[12:01:06] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:49610] logged in with entity id 949 at (54.30000001192093, 66.0, -70.30000001192093)
-[12:01:06] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[12:17:21] [Server thread/INFO]: System chat: Lennox12345Apfel fell from a high place
-[12:30:28] [User Authenticator #3/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[12:30:29] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:35508] logged in with entity id 17463 at (74.04632299143397, 79.0, -90.82191513771242)
-[12:30:29] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[12:30:33] [Server thread/INFO]: <Squidward_64> hi
-[12:36:01] [Server thread/INFO]: System chat: [Squidward_64: Set the weather to clear]
-[12:36:09] [Server thread/WARN]: Dark Oak Boat (vehicle of Lennox12345Apfel) moved too quickly! -5.965479899334312,0.0,8.518977542825724
-[12:36:09] [Server thread/WARN]: Dark Oak Boat (vehicle of Lennox12345Apfel) moved too quickly! -6.194923840277923,0.0,8.84662887879125
-[12:36:09] [Server thread/WARN]: Dark Oak Boat (vehicle of Lennox12345Apfel) moved too quickly! -6.424367833897861,0.0,9.174280178715094
-[12:36:09] [Server thread/WARN]: Dark Oak Boat (vehicle of Lennox12345Apfel) moved too quickly! -6.653811874926504,0.0,9.501931446201468
-[12:37:02] [Server thread/INFO]: Lennox12345Apfel lost connection: Timed out
-[12:37:02] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[12:37:03] [Server thread/WARN]: handleDisconnection() called twice
-[12:37:17] [User Authenticator #4/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[12:37:18] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:33148] logged in with entity id 23607 at (-17.940985529966294, 62.11076431274414, 528.4063518601054)
-[12:37:18] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[12:39:10] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[12:39:10] [Server thread/INFO]: System chat: Squidward_64 left the game
-[13:02:22] [Server thread/INFO]: Lennox12345Apfel lost connection: Timed out
-[13:02:22] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[13:03:19] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[19:04:55] [Server thread/INFO]: Stopping server
-[19:04:54] [Server console handler/ERROR]: Exception handling console input
-java.io.IOException: Input/output error
-	at java.base/java.io.FileInputStream.readBytes(Native Method)
-	at java.base/java.io.FileInputStream.read(FileInputStream.java:281)
-	at java.base/java.lang.System$In.read(System.java:1872)
-	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:328)
-	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:388)
-	at java.base/sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:279)
-	at java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:322)
-	at java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:186)
-	at java.base/java.io.InputStreamReader.read(InputStreamReader.java:183)
-	at java.base/java.io.BufferedReader.fill(BufferedReader.java:166)
-	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:333)
-	at java.base/java.io.BufferedReader.readLine(BufferedReader.java:400)
-	at net.minecraft.server.dedicated.DedicatedServer$1.run(DedicatedServer.java:149)
+[12:06:16] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[12:06:17] [Worker-Main-4/INFO]: Loaded 1919 advancements
+[12:06:17] [Server thread/INFO]: Starting minecraft server version 26.4.1
+[12:06:17] [Server thread/INFO]: Loading properties
+[12:06:17] [Server thread/INFO]: Default game type: SURVIVAL
+[12:06:17] [Server thread/INFO]: Starting Minecraft server on *:25566
+[12:06:18] [Server thread/INFO]: Preparing level "world"
+[12:06:18] [Server thread/INFO]: Loading 0 persistent chunks...
+[12:06:18] [Server thread/INFO]: Preparing spawn area: 100%
+[12:06:18] [Server thread/INFO]: Time elapsed: 16 ms
+[12:06:18] [Server thread/INFO]: Done (0.320s)! For help, type "help"
+[12:06:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[12:06:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[12:06:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[12:07:18] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[14:16:12] [User Authenticator #1/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
+[14:16:15] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:47046] logged in with entity id 66 at (17.60117194797261, 62.11076431274413, 400.49044597659935)
+[14:16:15] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
+[14:34:11] [Server thread/WARN]: Lennox12345Apfel moved too quickly! -7.937017585439847,0.9375,6.152083482198577
+[14:37:38] [Server thread/INFO]: <Lennox12345Apfel> T
+[15:18:07] [Server thread/INFO]: <Lennox12345Apfel> wwwwww
+[16:02:53] [Server thread/INFO]: Lennox12345Apfel lost connection: Disconnected
+[16:02:53] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
+[16:03:52] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[16:24:55] [Server thread/INFO]: System chat: Stopping the server
+[16:24:55] [Server thread/INFO]: Stopping server
+[16:24:55] [Server thread/INFO]: Saving players
+[16:24:55] [Server thread/INFO]: Saving worlds
+[16:24:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[16:24:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[16:24:55] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
