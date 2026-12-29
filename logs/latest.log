@@ -1,146 +1,39 @@
-[11:37:10] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[11:37:11] [Worker-Main-7/INFO]: Loaded 1919 advancements
-[11:37:11] [Server thread/INFO]: Starting minecraft server version 26.4.1
-[11:37:11] [Server thread/INFO]: Loading properties
-[11:37:11] [Server thread/INFO]: Default game type: SURVIVAL
-[11:37:11] [Server thread/INFO]: Starting Minecraft server on *:25566
-[11:37:11] [Server thread/INFO]: Preparing level "world"
-[11:37:11] [Server thread/INFO]: Loading 0 persistent chunks...
-[11:37:11] [Server thread/INFO]: Preparing spawn area: 100%
-[11:37:11] [Server thread/INFO]: Time elapsed: 15 ms
-[11:37:11] [Server thread/INFO]: Done (0.319s)! For help, type "help"
-[11:37:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[11:37:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[11:37:12] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[11:38:12] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[13:13:56] [User Authenticator #1/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[13:13:58] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:34322] logged in with entity id 89 at (62.40441090229959, 81.0, -79.4180607907491)
-[13:13:58] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[13:15:13] [Server thread/INFO]: Lennox12345Apfel lost connection: Timed out
-[13:15:13] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[13:15:13] [Server thread/WARN]: handleDisconnection() called twice
-[13:15:42] [User Authenticator #2/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[13:15:43] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:49110] logged in with entity id 1690 at (91.57510306001755, 67.2531999805212, 7.267398919876779)
-[13:15:43] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[13:24:02] [Server thread/INFO]: Villager Villager['Villager'/1533, l='ServerLevel[New World]', x=74.30, y=63.88, z=-6.30] died, message: 'Villager was slain by Lennox12345Apfel'
-[13:28:23] [Server thread/INFO]: <Lennox12345Apfel> e
-[13:40:42] [Server thread/INFO]: System chat: Lennox12345Apfel fell from a high place
-[13:42:48] [Server thread/INFO]: System chat: Lennox12345Apfel fell from a high place
-[13:43:01] [Server thread/INFO]: Lennox12345Apfel lost connection: Disconnected
-[13:43:01] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[13:44:01] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[14:44:04] [User Authenticator #3/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[14:44:06] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:56622] logged in with entity id 16577 at (92.34625864153888, 63.0, -16.56218117644615)
-[14:44:06] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[14:47:54] [Server thread/INFO]: System chat: Lennox12345Apfel has made the advancement [Sneak 100]
-[14:51:07] [Server thread/INFO]: System chat: Lennox12345Apfel burned to death
-[14:59:09] [Server thread/INFO]: System chat: Lennox12345Apfel fell from a high place
-[15:06:38] [Server thread/INFO]: Lennox12345Apfel lost connection: Disconnected
-[15:06:38] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[15:07:37] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[15:38:41] [User Authenticator #4/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[15:38:43] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:53348] logged in with entity id 27681 at (81.15801424431184, 63.0, -8.699999988079071)
-[15:38:43] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[15:42:35] [Server thread/INFO]: System chat: Lennox12345Apfel discovered the floor was lava
-[15:43:23] [Server thread/INFO]: <Lennox12345Apfel> w
-[15:55:15] [Server thread/INFO]: Lennox12345Apfel lost connection: Disconnected
-[15:55:15] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[15:55:59] [User Authenticator #5/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[15:56:00] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:53422] logged in with entity id 36255 at (85.5, 63.0, -9.5)
-[15:56:00] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[15:56:28] [Server thread/INFO]: Lennox12345Apfel lost connection: Disconnected
-[15:56:28] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[15:57:27] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[17:56:37] [User Authenticator #6/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[17:56:38] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:45488] logged in with entity id 37378 at (85.5, 63.0, -9.5)
-[17:56:38] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[17:59:14] [Server thread/INFO]: System chat: Lennox12345Apfel was slain by Enderman
-[17:59:26] [User Authenticator #7/INFO]: UUID of player Squidward_64 is 78e1f440-497b-4f9c-8c9a-8fe9aed02c87
-[17:59:26] [Server thread/INFO]: Squidward_64[/[0:0:0:0:0:0:0:1]:50860] logged in with entity id 40116 at (80.33864563807316, 96.0, 8.707729433765527)
-[17:59:26] [Server thread/INFO]: System chat: Squidward_64 joined the game
-[17:59:31] [Server thread/INFO]: <Squidward_64> hi
-[18:00:05] [Server thread/INFO]: <Lennox12345Apfel> HI PHIL KANN NICHT DRAUF KOMMEN ES GEHT BEI IHM NICHT
-[18:00:19] [Server thread/INFO]: <Squidward_64> schlecht
-[18:00:28] [Server thread/INFO]: <Squidward_64> ich hab die white list ausgestellt
-[18:00:38] [Server thread/INFO]: <Squidward_64> was steht den bei ihm als fehler dran
-[18:01:27] [Server thread/INFO]: <Lennox12345Apfel> VERBIN DUMG KANN NICHT HERGESTELLT WERDEN UNBEKANNTER SERVER ICH SCHICK DIR GLEICH BILD
-[18:01:41] [Server thread/INFO]: <Squidward_64> alles klar
-[18:03:59] [User Authenticator #8/INFO]: UUID of player RxB_Icecube is f0bbeb4d-1c34-4219-9174-be50ec6b4729
-[18:03:59] [Server thread/INFO]: RxB_Icecube[/[0:0:0:0:0:0:0:1]:47292] logged in with entity id 41681 at (-1.5, 111.0, -9.5)
-[18:03:59] [Server thread/INFO]: System chat: RxB_Icecube joined the game
-[18:04:11] [Server thread/INFO]: System chat: [Squidward_64: Added RxB_Icecube to the whitelist]
-[18:04:17] [Server thread/INFO]: System chat: [Squidward_64: Whitelist is now turned on]
-[18:04:26] [Server thread/INFO]: Squidward_64 lost connection: Disconnected
-[18:04:26] [Server thread/INFO]: System chat: Squidward_64 left the game
-[18:05:30] [Server thread/INFO]: System chat: RxB_Icecube has made the advancement [Suit Up]
-[18:05:32] [Server thread/INFO]: System chat: RxB_Icecube has made the advancement [Acquire Hardware]
-[18:05:35] [Server thread/INFO]: System chat: RxB_Icecube has made the advancement [Diamonds!]
-[18:08:03] [Server thread/INFO]: System chat: RxB_Icecube has made the advancement [Sweet Dreams]
-[18:08:05] [User Authenticator #9/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
-[18:08:06] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:41250] logged in with entity id 43350 at (82.54839209555297, 79.0, -81.72167127575793)
-[18:08:06] [Server thread/INFO]: System chat: Coralius joined the game
-[18:10:48] [Server thread/INFO]: System chat: RxB_Icecube was slain by Lennox12345Apfel
-[18:11:08] [Server thread/INFO]: Coralius lost connection: Disconnected
-[18:11:08] [Server thread/INFO]: System chat: Coralius left the game
-[18:11:19] [Server thread/INFO]: <Lennox12345Apfel> w
-[18:11:44] [Server thread/INFO]: <Lennox12345Apfel> geh
-[18:12:06] [User Authenticator #10/INFO]: UUID of player Coralius is 4dc4f8b1-1b03-493e-9e9e-9830e19584ac
-[18:12:06] [Server thread/INFO]: Coralius[/[0:0:0:0:0:0:0:1]:36882] logged in with entity id 44725 at (93.88868840855561, 70.0, -31.020993634391857)
-[18:12:06] [Server thread/INFO]: System chat: Coralius joined the game
-[18:18:29] [Server thread/INFO]: System chat: RxB_Icecube drowned
-[18:20:27] [Server thread/INFO]: System chat: RxB_Icecube has made the advancement [Stone Age]
-[18:21:19] [Server thread/INFO]: Coralius lost connection: Timed out
-[18:21:19] [Server thread/INFO]: System chat: Coralius left the game
-[18:29:41] [Server thread/INFO]: System chat: RxB_Icecube was blown up by Creeper
-[18:29:52] [Server thread/INFO]: System chat: RxB_Icecube has made the advancement [We Need to Go Deeper]
-[18:30:25] [Server thread/INFO]: System chat: RxB_Icecube fell from a high place
-[18:31:33] [Server thread/WARN]: Lennox12345Apfel moved too quickly! -7.597007642194143,-0.7539862017387549,-6.742248711014092
-[18:32:41] [Server thread/INFO]: Lennox12345Apfel lost connection: Timed out
-[18:32:41] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[18:34:25] [User Authenticator #11/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[18:34:26] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:52128] logged in with entity id 57229 at (57.409077086793886, 77.0, -82.79953921982012)
-[18:34:26] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[18:38:33] [Server thread/INFO]: System chat: RxB_Icecube fell from a high place
-[18:39:01] [Server thread/INFO]: System chat: Lennox12345Apfel fell from a high place
-[18:39:09] [Server thread/INFO]: <RxB_Icecube> WAS GEHT
-[18:42:30] [Server thread/INFO]: System chat: Lennox12345Apfel fell from a high place
-[18:43:16] [Server thread/INFO]: System chat: RxB_Icecube fell from a high place
-[18:48:06] [Server thread/INFO]: System chat: RxB_Icecube fell from a high place
-[18:51:12] [Server thread/INFO]: System chat: Lennox12345Apfel was slain by RxB_Icecube
-[18:52:39] [Server thread/INFO]: System chat: RxB_Icecube was slain by Lennox12345Apfel using [erSTE]
-[18:57:06] [Server thread/INFO]: Lennox12345Apfel lost connection: Disconnected
-[18:57:06] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[18:57:40] [Server thread/INFO]: System chat: RxB_Icecube fell from a high place
-[19:11:41] [Server thread/INFO]: RxB_Icecube lost connection: Disconnected
-[19:11:42] [Server thread/INFO]: System chat: RxB_Icecube left the game
-[19:11:44] [User Authenticator #12/INFO]: UUID of player RxB_Icecube is f0bbeb4d-1c34-4219-9174-be50ec6b4729
-[19:11:44] [Server thread/INFO]: RxB_Icecube[/[0:0:0:0:0:0:0:1]:50920] logged in with entity id 76912 at (1.087135416098951, 66.5875, -60.5)
-[19:11:44] [Server thread/INFO]: System chat: RxB_Icecube joined the game
-[19:15:00] [User Authenticator #13/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[19:15:24] [Server thread/INFO]: Lennox12345Apfel (8a5e74b4-646b-4700-a795-0174f959ac7f) lost connection: Timed out
-[19:15:59] [User Authenticator #14/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[19:16:03] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:50826] logged in with entity id 79172 at (94.9313121777767, 64.0, 0.14090414654152453)
-[19:16:03] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[19:16:32] [Server thread/INFO]: Lennox12345Apfel lost connection: Timed out
-[19:16:32] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[19:17:08] [User Authenticator #15/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
-[19:17:09] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:54010] logged in with entity id 79760 at (93.33067095713102, 63.0, 3.6561853476756125)
-[19:17:09] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
-[19:18:38] [Server thread/INFO]: System chat: RxB_Icecube was slain by Lennox12345Apfel using [erSTE]
-[19:19:02] [Server thread/INFO]: System chat: Lennox12345Apfel was slain by RxB_Icecube
-[19:19:16] [Server thread/INFO]: System chat: Lennox12345Apfel was slain by RxB_Icecube
-[19:19:45] [Server thread/INFO]: System chat: RxB_Icecube was slain by Lennox12345Apfel
-[19:19:50] [Server thread/INFO]: System chat: Lennox12345Apfel was slain by RxB_Icecube
-[19:20:08] [Server thread/INFO]: <Lennox12345Apfel> ww
-[19:27:40] [Server thread/INFO]: RxB_Icecube lost connection: Disconnected
-[19:27:40] [Server thread/INFO]: System chat: RxB_Icecube left the game
-[19:30:13] [Server thread/INFO]: Lennox12345Apfel lost connection: Disconnected
-[19:30:13] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
-[19:31:10] [Server thread/INFO]: Server empty for 60 seconds, pausing
-[19:46:22] [Server thread/INFO]: System chat: Stopping the server
-[19:46:22] [Server thread/INFO]: Stopping server
-[19:46:22] [Server thread/INFO]: Saving players
-[19:46:22] [Server thread/INFO]: Saving worlds
-[19:46:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[19:46:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[19:46:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[19:47:19] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[19:47:20] [Worker-Main-6/INFO]: Loaded 1919 advancements
+[19:47:20] [Server thread/INFO]: Starting minecraft server version 26.4.1
+[19:47:20] [Server thread/INFO]: Loading properties
+[19:47:20] [Server thread/INFO]: Default game type: SURVIVAL
+[19:47:20] [Server thread/INFO]: Starting Minecraft server on *:25566
+[19:47:20] [Server thread/INFO]: Preparing level "world"
+[19:47:20] [Server thread/INFO]: Loading 0 persistent chunks...
+[19:47:20] [Server thread/INFO]: Time elapsed: 12 ms
+[19:47:20] [Server thread/INFO]: Done (0.268s)! For help, type "help"
+[19:47:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[19:47:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[19:47:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[19:48:19] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[20:16:52] [User Authenticator #1/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
+[20:16:53] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:60200] logged in with entity id 163 at (157.09503985224015, 72.0, -45.13466128441562)
+[20:16:53] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
+[20:24:19] [Server thread/INFO]: Lennox12345Apfel lost connection: Timed out
+[20:24:19] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
+[20:24:19] [Server thread/WARN]: handleDisconnection() called twice
+[20:25:16] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[20:31:59] [User Authenticator #2/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
+[20:32:00] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:39352] logged in with entity id 3289 at (82.69499340509209, 63.0, -20.07499998807907)
+[20:32:00] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
+[20:46:20] [Server thread/INFO]: Lennox12345Apfel lost connection: Timed out
+[20:46:20] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
+[20:47:04] [User Authenticator #3/INFO]: UUID of player Lennox12345Apfel is 8a5e74b4-646b-4700-a795-0174f959ac7f
+[20:47:04] [Server thread/INFO]: Lennox12345Apfel[/[0:0:0:0:0:0:0:1]:35904] logged in with entity id 7608 at (84.22720926310828, 63.0, 4.0128289475185115)
+[20:47:04] [Server thread/INFO]: System chat: Lennox12345Apfel joined the game
+[20:48:59] [Server thread/INFO]: Lennox12345Apfel lost connection: Timed out
+[20:48:59] [Server thread/INFO]: System chat: Lennox12345Apfel left the game
+[20:49:57] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[23:07:18] [Server thread/INFO]: System chat: Stopping the server
+[23:07:18] [Server thread/INFO]: Stopping server
+[23:07:18] [Server thread/INFO]: Saving players
+[23:07:18] [Server thread/INFO]: Saving worlds
+[23:07:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[23:07:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[23:07:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
